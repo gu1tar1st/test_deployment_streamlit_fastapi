@@ -1,0 +1,1 @@
+# init file for other files to import module 'script'
