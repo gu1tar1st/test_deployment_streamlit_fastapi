@@ -52,10 +52,10 @@ def download_model(local_path: str, prefix: str):
     print(f"Total downloaded: {downloaded} files")
 
 
-download_model(local_path1, prefix1)
-download_model(local_path2, prefix2)
+# download_model(local_path1, prefix1)
+# download_model(local_path2, prefix2)
 
-print("\nCurrent working directory:", os.getcwd())
+# print("\nCurrent working directory:", os.getcwd())
 
 # function to upload image object (not local file) to S3 to ease data load for image tasks
 def upload_imgobj_2S3(fileobj, prefix: str = "images", obj_name=None):
