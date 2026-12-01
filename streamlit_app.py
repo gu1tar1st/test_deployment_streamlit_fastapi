@@ -10,7 +10,7 @@ import pandas as pd
 # )
 # print(url)
 
-BASE_API_URL = "http://127.0.0.1:8001/api/v1/"
+BASE_API_URL = "http://127.0.0.1:8502/api/v1/"
 HEADERS = {
     'Content-Type': 'application/json'
 }
